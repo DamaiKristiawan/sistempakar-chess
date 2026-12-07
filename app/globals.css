@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-ink-950: #050f1d;
+  --color-ink-900: #07182b;
+  --color-ink-800: #0b2640;
+  --color-ink-700: #12365a;
+  --color-sea-400: #2dd4bf;
+  --color-sea-500: #14b8a6;
+  --color-sea-600: #0d9488;
+}
+
+html {
+  background: #06182c;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #e6eef7;
+  background:
+    radial-gradient(60rem 40rem at 85% -10%, rgba(45, 212, 191, 0.16), transparent 60%),
+    radial-gradient(50rem 36rem at -10% 10%, rgba(56, 120, 200, 0.22), transparent 60%),
+    linear-gradient(180deg, #06182c 0%, #082338 55%, #07303d 100%);
+  background-attachment: fixed;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* papan: ukuran bidak mengikuti lebar papan */
+.papan {
+  container-type: inline-size;
+}
+
+.bidak {
+  font-size: 9.4cqw;
+  line-height: 1;
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "DejaVu Sans", "Apple Symbols", sans-serif;
+  user-select: none;
+  paint-order: stroke fill;
+}
+.bidak-w {
+  color: #ffffff;
+  -webkit-text-stroke: 0.06em #0a1c30;
+}
+.bidak-b {
+  color: #0a1626;
+  -webkit-text-stroke: 0.05em rgba(255, 255, 255, 0.55);
+}
+
+.garis-halus {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
